@@ -238,8 +238,8 @@ public class VariantImport {
         VariantSampleDetail vsd = new VariantSampleDetail(); // add to variant_sample_detail with eva sample leave zygosity stuff empty
         vsd.setId(vmd.getId());
         vsd.setSampleId(releaseSamples.get(e.getMapkey()));
-        vsd.setDepth(9);
-        vsd.setVariantFrequency(-1);
+        vsd.setDepth(100000);
+        vsd.setVariantFrequency(100000);
         return vsd;
     }
 
