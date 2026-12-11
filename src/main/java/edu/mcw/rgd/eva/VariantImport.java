@@ -239,7 +239,7 @@ public class VariantImport {
         vsd.setId(vmd.getId());
         vsd.setSampleId(releaseSamples.get(e.getMapkey()));
         vsd.setDepth(9);
-        vsd.setVariantFrequency(1);
+        vsd.setVariantFrequency(-1);
         return vsd;
     }
 
